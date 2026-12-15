@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gabriela Lamounier Advocacia: advogada em Parauapebas</title>
+<meta name="description" content="Escritório de advocacia em Cidade Nova, Parauapebas (PA). Atendimento de segunda a sexta, das 8h às 17h, com nota 5,0 em 20 avaliações no Google.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabriela Lamounier Advocacia: advogada em Parauapebas">
+<meta property="og:description" content="Advocacia em Parauapebas, com atendimento presencial em Cidade Nova, de segunda a sexta, das 8h às 17h.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e8e8e3">
+<!-- <link rel="canonical" href="https://[domínio da cliente]/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Hanken+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #e8e8e3; --p-surface: #dcdcd6; --p-ink: #181715; --p-muted: #5c5b56;
+  --p-accent: #bfb21a; --p-accent-ink: #181715; --p-action: #181715; --p-action-ink: #e8e8e3;
+  --p-inv-bg: #181715; --p-inv-surface: #242321; --p-inv-ink: #e8e8e3; --p-inv-muted: #91908d;
+  --p-inv-accent: #bfb21a; --p-inv-accent-ink: #181715; --p-inv-action: #bfb21a; --p-inv-action-ink: #181715;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+/* picture-develops: the section's one photograph, on the split's right column */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+/* reviews list (the brief's own Google reviews, verbatim) */
+.review-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-6); list-style: none; margin: 0; padding: 0; }
+.review-list > li { border-top: 1px solid var(--line); padding-top: var(--s-5); }
+.review-list blockquote { margin: 0; }
+.review-list blockquote p { font: var(--display-weight) clamp(18px, 1.4vw, 21px)/1.4 var(--font-display); letter-spacing: var(--display-tracking); color: var(--ink); margin: 0; }
+.review-list figcaption { margin-top: var(--s-4); font-size: var(--t-small); font-weight: 500; color: var(--muted); }
+.review-stars { color: var(--ink); letter-spacing: 2px; margin-right: var(--s-3); }
+/* contact block */
+.contact-address { font: var(--display-weight) clamp(26px, 2.6vw, 38px)/1.25 var(--font-display); letter-spacing: var(--display-tracking); color: var(--ink); font-style: normal; }
+.contact-links { display: grid; gap: var(--s-4); list-style: none; margin: 0; padding: 0; }
+.contact-links .link { min-height: 44px; }
+/* stacked (tablet and phone): the services photograph fills the column the way the reviews and contact ones do */
+@media (max-width: 1023px) {
+  #atuacao .grid.fill { display: flex; flex-direction: column; }
+  #atuacao .frame--split { --ratio: 0px; flex: 1 1 0; height: auto; min-height: 200px; }
+}
+/* small desktop: the hero title keeps Parauapebas on one line */
+@media (min-width: 1024px) and (max-width: 1279px) { .hero--photo { --ly-h1-xl: 54px; } }
+/* phone: the footer rows fit their two screens */
+@media (max-width: 639px) { .closing__links { gap: var(--s-4); } #advogada .develop { margin-top: var(--s-6); } .hero--photo { --photo: 40svh; } }
+/* phone: the long name steps down to its mark, so the main button and the menu button fit beside it */
+@media (max-width: 639px) { header .nav__logo { font-size: 0; gap: 0; } }
+/* phone: service rows keep their names, the contact column compacts */
+@media (max-width: 639px) {
+  #atuacao .rows p { display: none; }
+  #atuacao .rows > li { padding-block: var(--s-2); }
+  #contato .contact-links { gap: var(--s-2); }
+  #contato .hours dt, #contato .hours dd { padding-block: var(--s-1); }
+  #contato .stack-5 { gap: var(--s-3); }
+  #contato .section-head p { display: none; }
+  #contato .contact-address { font-size: 23px; }
+  #contato .frame--fill { min-height: 120px; }
+}
+/* phone (390): the steps photograph fills the second screen to its foot */
+@media (min-width: 390px) and (max-width: 639px) {
+  #atendimento .mo-pc__visual > img { aspect-ratio: 14 / 15; max-height: none; }
+}
+/* tablet: the steps photographs leave exactly one screen of steps */
+@media (min-width: 640px) and (max-width: 819px) {
+  #atendimento .mo-pc__visual > img { aspect-ratio: 16 / 9; max-height: none; }
+}
+@media (min-width: 820px) and (max-width: 1023px) {
+  #atendimento .mo-pc__visual > img { aspect-ratio: 3 / 2; max-height: none; }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: hero photo (re-dealt: the first deal, split, failed the hero-lines stress test), nav nav-centre, close close-type, footer footer-columns, rhythm space, buttons arrow, mark arc
+     palette paper-grey-brass: warm stone ground and brass accent answer the office rooms in the photographs (grey stone floors, black furniture, warm lamp light); type newsreader (the first pairing, work-sans, failed the hero-lines stress test at 45 characters)
+     moments: pinned-chapters in #atendimento (the three steps of the service), picture-develops (film look) in #advogada (the consultation room develops)
+     screens: hero 1 · #atuacao 1 · #atendimento 2 (pinned, live) · #advogada 1 · #avaliacoes 1 · #contato 1 · footer 1
+     voice: facts only — plain declaratives, numbers from the Google profile, no humour -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top" aria-label="Gabriela Lamounier Advocacia"><span class="mark" data-mark="arc" aria-hidden="true"></span>Gabriela Lamounier</a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#atuacao">Atuação <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">O escritório</p>
+              <a href="#atuacao">Atuação<span>Administração pública, análise e acompanhamento</span></a>
+              <a href="#atendimento">Atendimento<span>WhatsApp, conversa e próximos passos</span></a>
+              <a href="#advogada">Advogada<span>A Dra. Gabriela Lamounier</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Para quem chega</p>
+              <a href="#avaliacoes">Avaliações<span>Nota 5,0 no Google</span></a>
+              <a href="#contato">Escritório<span>Rua Seis, Cidade Nova</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#avaliacoes">Avaliações</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contato">Escritório</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar uma conversa</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+    <img class="hero__bg" src="assets/img/gabriela/retrato-hero.jpg" srcset="assets/img/gabriela/retrato_w800.jpg 800w, assets/img/gabriela/retrato_w1200.jpg 1200w, assets/img/gabriela/retrato-hero.jpg 2399w" sizes="(max-width: 639px) 390px, 1440px" alt="Dra. Gabriela Lamounier de blazer preto, em pé ao lado da cadeira do escritório" width="2399" height="1600" style="--ly-pos: 68% 50%; --ly-pos-phone: 62% 50%" fetchpriority="high" data-source="client" data-subject="Retrato da Dra. Gabriela Lamounier">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Advocacia em Parauapebas</h1>
+        <p class="hero__lead">Nota 5,0 em 20 avaliações no Google. Atende na Rua Seis, em Cidade Nova; chame no WhatsApp e combine a conversa.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar uma conversa<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#avaliacoes">Ver avaliações</a>
+        </div>
+      </div>
+      <dl class="hero__facts">
+        <div><dt>Nota no Google</dt><dd>5,0 em 20 avaliações</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, 8h às 17h</dd></div>
+        <div><dt>Escritório</dt><dd>Rua Seis, Cidade Nova</dd></div>
+        <div><dt>Atendimento</dt><dd>Presencial e WhatsApp</dd></div>
+      </dl>
+    </div></div>
+  </section>
+
+  <!-- services-list as peek-list: three rows, one photograph each (fachada, recepção, sala de conversa) -->
+  <section class="section" id="atuacao" aria-labelledby="atuacao-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="atuacao-h">Atuação em 3 frentes</h2>
+        <p>Do primeiro documento à resolução da causa.</p>
+      </div>
+      <div class="grid grid--top fill" data-peek>
+        <div class="span-5">
+        <ul class="rows">
+          <li data-peek-to="servidor" tabindex="0"><span class="rows__name">Administração pública e servidor</span><p>Quem foi servidor contratado e ficou sem pagamento no fim do contrato.</p></li>
+          <li data-peek-to="analise" tabindex="0"><span class="rows__name">Análise de documentos e do caso</span><p>Documentos lidos, situação explicada e próximos passos mostrados.</p></li>
+          <li data-peek-to="acompanhamento" tabindex="0"><span class="rows__name">Acompanhamento até a resolução</span><p>Atuação do início ao fim, no escritório e pelo WhatsApp.</p></li>
+        </ul>
+        <p><a class="link" href="#atendimento">Ver o passo a passo</a></p>
+        </div>
+        <div class="frame frame--photo frame--split span-6 start-7">
+          <img class="frame__img" data-peek-for="servidor" src="assets/img/gabriela/fachada.jpg" srcset="assets/img/gabriela/fachada_w800.jpg 800w, assets/img/gabriela/fachada.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Fachada do escritório Gabriela Lamounier Advocacia, com letreiro preto sobre a entrada" width="1000" height="1333" data-source="client" data-subject="Fachada do escritório">
+          <img class="frame__img" data-peek-for="analise" src="assets/img/gabriela/recepcao-logo.jpg" srcset="assets/img/gabriela/recepcao-logo_w800.jpg 800w, assets/img/gabriela/recepcao-logo.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Recepção do escritório, com poltronas cinza e parede preta com o nome do escritório" width="1000" height="1333" hidden data-source="client" data-subject="Recepção do escritório">
+          <img class="frame__img" data-peek-for="acompanhamento" src="assets/img/gabriela/mesa-redonda.jpg" srcset="assets/img/gabriela/mesa-redonda_w800.jpg 800w, assets/img/gabriela/mesa-redonda.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Mesa redonda da sala de conversa, ao lado da escada do escritório" width="1000" height="1333" hidden data-source="client" data-subject="Sala de conversa">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- pinned-chapters: the three steps of the service, one frame at the right -->
+  <section class="section" id="atendimento" style="--h: 2; --hm: 2" data-moment="pinned-chapters" aria-labelledby="atendimento-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="atendimento-h">O atendimento em 3 passos</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Chame no WhatsApp</h3>
+            <p>Mande mensagem para (94) 99162-2014 e conte, em poucas linhas, o que aconteceu.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/gabriela/escritorio-interno.jpg" srcset="assets/img/gabriela/escritorio-interno_w800.jpg 800w, assets/img/gabriela/escritorio-interno.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Mesa de trabalho em L do escritório, com notebook, impressora e prateleiras" width="1000" height="1333" loading="lazy" data-source="client" data-subject="Mesa de trabalho do escritório"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Passo 2: conversa com a advogada</h3>
+            <p>A Dra. Gabriela ouve o caso e lê os documentos apresentados.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/gabriela/mesa-auxiliar.jpg" srcset="assets/img/gabriela/mesa-auxiliar_w800.jpg 800w, assets/img/gabriela/mesa-auxiliar.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Mesa de atendimento com cadeira, janela de persiana e planta no canto" width="1000" height="1333" loading="lazy" data-source="client" data-subject="Mesa de atendimento"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Análise do caso e acompanhamento do processo</h3>
+            <p>Com o caso analisado, o escritório conduz os próximos passos até a resolução.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/gabriela/mesa-quadros.jpg" srcset="assets/img/gabriela/mesa-quadros_w800.jpg 800w, assets/img/gabriela/mesa-quadros.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Mesa de trabalho com notebook e três quadros em preto e branco na parede" width="1000" height="1333" loading="lazy" data-source="client" data-subject="Mesa de trabalho com quadros"></figure>
+          </li>
+        </ol>
+        <p><a class="link" href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar uma conversa</a></p>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <!-- picture-develops (film look): the lawyer's portrait develops as the section enters -->
+  <section class="section" id="advogada" aria-labelledby="advogada-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="advogada-h">A advogada Gabriela Lamounier</h2>
+          <p>Nas avaliações do escritório, clientes destacam a atenção, a educação e a transparência da Dra. Gabriela no atendimento.</p>
+        </div>
+        <p>É esse atendimento que o escritório mantém: conversa direta sobre o caso, documentos lidos com calma e retorno pelo WhatsApp, de segunda a sexta.</p>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/img/gabriela/mesa-principal.jpg" srcset="assets/img/gabriela/mesa-principal_w800.jpg 800w, assets/img/gabriela/mesa-principal.jpg 1000w" sizes="(max-width: 639px) 342px, 628px" alt="Sala de atendimento do escritório, com a mesa de trabalho da Dra. Gabriela, notebook, cadeiras e quadros na parede" width="1000" height="1333" loading="lazy" data-source="client" data-subject="Sala de atendimento"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="avaliacoes" style="--hm: 2" aria-labelledby="avaliacoes-h">
+    <div class="wrap grid fill">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="avaliacoes-h">Avaliações de clientes no Google</h2>
+          <p class="t-lead">Nota 5,0 em 20 avaliações no Google.</p>
+        </div>
+        <ul class="review-list">
+          <li>
+            <figure>
+              <blockquote><p>“Muito satisfeita excelente profissional, com certeza é a melhor e se precisar novamente não tenho dúvidas de que irei procurá-la novamente.”</p></blockquote>
+              <figcaption><span class="review-stars" aria-hidden="true">★★★★★</span>Elenilde Nunes</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <blockquote><p>“Ótima profissional! Analisou e resolveu minha causa assim como o esperado! Com certeza recomendarei a mais pessoas!”</p></blockquote>
+              <figcaption><span class="review-stars" aria-hidden="true">★★★★★</span>Elly Carvalho</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <blockquote><p>“Excelente atendimento, profissionais competentes e muito comprometimento com os clientes. Super indico”</p></blockquote>
+              <figcaption><span class="review-stars" aria-hidden="true">★★★★★</span>Lilian Prado</figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Gabriela+Lamounier+Advocacia+Parauapebas" target="_blank" rel="noopener">Ler as 20 avaliações no Google Maps</a></p>
+      </div>
+      <figure class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="assets/img/gabriela/recepcao-janela-tall.jpg" srcset="assets/img/gabriela/recepcao-janela-tall.jpg 570w" sizes="(max-width: 639px) 342px, 628px" alt="Sala de espera com poltronas cinza, mesa lateral e janela de persiana" width="570" height="1333" loading="lazy" data-source="client" data-subject="Sala de espera do escritório">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="contato" aria-labelledby="contato-h">
+    <div class="wrap grid fill">
+      <div class="span-5 stack-5">
+        <div class="section-head">
+          <h2 id="contato-h">Escritório na Rua Seis, Cidade Nova</h2>
+          <p class="t-lead">Atendimento presencial em Parauapebas, seg a sex, 8h às 17h.</p>
+        </div>
+        <address class="contact-address">Rua Seis, 18 — Cidade Nova<br>Parauapebas — PA</address>
+        <dl class="hours" data-tz="America/Belem">
+          <dt>Segunda a sexta</dt><dd>8h às 17h</dd>
+          <dt>Sábado</dt><dd>Fechado</dd>
+          <dt>Domingo</dt><dd>Fechado</dd>
+        </dl>
+        <ul class="contact-links">
+          <li><a class="link" href="tel:+5594991622014">Ligar para o escritório</a></li>
+          <li><a class="link" href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar no WhatsApp</a></li>
+          <li><a class="link" href="https://www.openstreetmap.org/search?query=Rua%20Seis%20Cidade%20Nova%20Parauapebas%20PA" target="_blank" rel="noopener">Traçar rota</a></li>
+        </ul>
+      </div>
+      <figure class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="assets/img/gabriela/rua-tall.jpg" srcset="assets/img/gabriela/rua-tall.jpg 900w" sizes="(max-width: 639px) 342px, 628px" alt="Rua Seis em Cidade Nova, com a fachada do escritório à esquerda" width="900" height="900" loading="lazy" style="--ly-pos: 30% 12%" data-source="client" data-subject="Rua Seis em frente ao escritório">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--columns g2m" id="rodape" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Agende uma conversa com a Dra. Gabriela</h2>
+        <p class="t-lead">Segunda a sexta, das 8h às 17h, na Rua Seis, em Cidade Nova.</p>
+      </div>
+      <a class="btn btn--primary" href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar uma conversa<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Gabriela Lamounier</a>
+          <p class="footer__lede">Advocacia em Parauapebas, com atendimento presencial em Cidade Nova.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Atuação</h3><ul><li><a href="#atuacao">Atuação do escritório</a></li><li><a href="#atendimento">Atendimento em 3 passos</a></li><li><a href="#advogada">A advogada</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Escritório</h3><ul><li><a href="#avaliacoes">Avaliações no Google</a></li><li><a href="#contato">Endereço e horários</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contato</h3><ul><li><a href="https://wa.me/5594991622014?text=Ol%C3%A1%2C%20Gabriela%20Lamounier%20Advocacia!%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Falar no WhatsApp</a></li><li><a href="tel:+5594991622014">Ligar para o escritório</a></li><li><a href="https://www.openstreetmap.org/search?query=Rua%20Seis%20Cidade%20Nova%20Parauapebas%20PA" target="_blank" rel="noopener">Traçar rota</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Horário</h3><ul><li>Segunda a sexta, das 8h às 17h</li><li>Sábado e domingo fechados</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Gabriela Lamounier Advocacia</span>
+        <a class="credits" href="https://www.google.com/maps/search/?api=1&amp;query=Gabriela+Lamounier+Advocacia+Parauapebas" target="_blank" rel="noopener">Fotografias e avaliações via Google Maps</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
